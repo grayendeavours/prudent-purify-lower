@@ -1,0 +1,739 @@
+[
+  {
+    "created": "2024-09-22T11:24:09.145Z",
+    "description": "Demo HTTP logs from a web server ",
+    "id": "sample-http-logs",
+    "name": "sample-http-logs",
+    "fields": [
+      {
+        "name": "_sysTime",
+        "type": "datetime",
+        "unit": ""
+      },
+      {
+        "name": "_time",
+        "type": "datetime",
+        "unit": ""
+      },
+      {
+        "name": "content_type",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "id",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "method",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "req_duration_ms",
+        "type": "integer",
+        "unit": "ms"
+      },
+      {
+        "name": "resp_body_size_bytes",
+        "type": "integer",
+        "unit": "decmbytes"
+      },
+      {
+        "name": "resp_header_size_bytes",
+        "type": "integer",
+        "unit": "Kbits"
+      },
+      {
+        "name": "server_datacenter",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "status",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "uri",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "user_agent",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "geo.city",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "geo.country",
+        "type": "string",
+        "unit": ""
+      }
+    ]
+  },
+  {
+    "created": "2025-05-31T08:29:21.613Z",
+    "description": "Demo traces from an e-commerce application",
+    "id": "otel-demo-traces",
+    "name": "otel-demo-traces",
+    "fields": [
+      {
+        "name": "_sysTime",
+        "type": "datetime",
+        "unit": ""
+      },
+      {
+        "name": "_time",
+        "type": "datetime",
+        "unit": ""
+      },
+      {
+        "name": "duration",
+        "type": "integer",
+        "unit": "ns"
+      },
+
+      {
+        "name": "kind",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "parent_span_id",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "scope",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "span_id",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "trace_id",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "attributes.client.address",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "attributes.code.filepath",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "attributes.code.function",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "attributes.code.lineno",
+        "type": "integer",
+        "unit": ""
+      },
+      {
+        "name": "attributes.code.namespace",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "attributes.code.file.path",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "attributes.code.function.name",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "attributes.code.line.number",
+        "type": "integer",
+        "unit": "ms"
+      },
+      {
+        "name": "attributes.db.statement",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "attributes.db.system",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "attributes.db.redis.database_index",
+        "type": "integer",
+        "unit": ""
+      },
+      {
+        "name": "attributes.error.message",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "attributes.error.type",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "attributes.feature_flag.key",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "attributes.feature_flag.provider_name",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "attributes.feature_flag.variant",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "attributes.feature_flag.provider.name",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "attributes.feature_flag.result.variant",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "attributes.http.client_ip",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "attributes.http.flavor",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "attributes.http.host",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "attributes.http.method",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "attributes.http.request_content_length_uncompressed",
+        "type": "integer",
+        "unit": ""
+      },
+      {
+        "name": "attributes.http.route",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "attributes.http.scheme",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "attributes.http.target",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "attributes.http.url",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "attributes.http.user_agent",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "attributes.http.request.method",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "attributes.http.response.status_code",
+        "type": "integer",
+        "unit": ""
+      },
+      {
+        "name": "attributes.messaging.client_id",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "attributes.messaging.destination",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "attributes.messaging.destination_kind",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "attributes.messaging.message_id",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "attributes.messaging.message_payload_size_bytes",
+        "type": "integer",
+        "unit": ""
+      },
+      {
+        "name": "attributes.messaging.operation",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "attributes.messaging.system",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "attributes.messaging.batch.message_count",
+        "type": "integer",
+        "unit": ""
+      },
+      {
+        "name": "attributes.messaging.destination.kind",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "attributes.messaging.destination.name",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "attributes.messaging.kafka.partition",
+        "type": "integer",
+        "unit": ""
+      },
+      {
+        "name": "attributes.messaging.kafka.consumer.group",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "attributes.messaging.kafka.destination.partition",
+        "type": "integer",
+        "unit": ""
+      },
+      {
+        "name": "attributes.messaging.kafka.message.offset",
+        "type": "integer",
+        "unit": ""
+      },
+      {
+        "name": "attributes.messaging.kafka.source.partition",
+        "type": "integer",
+        "unit": ""
+      },
+      {
+        "name": "attributes.messaging.message.payload_size_bytes",
+        "type": "integer",
+        "unit": ""
+      },
+      {
+        "name": "attributes.messaging.message.body.size",
+        "type": "integer",
+        "unit": ""
+      },
+      {
+        "name": "attributes.net.transport",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "attributes.net.host.ip",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "attributes.net.host.name",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "attributes.net.peer.ip",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "attributes.net.peer.name",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "attributes.net.sock.peer.addr",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "attributes.net.sock.peer.port",
+        "type": "integer",
+        "unit": ""
+      },
+      {
+        "name": "attributes.network.transport",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "attributes.network.type",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "attributes.network.peer.address",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "attributes.network.peer.port",
+        "type": "integer",
+        "unit": ""
+      },
+      {
+        "name": "attributes.network.protocol.version",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "attributes.peer.service",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "attributes.rpc.method",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "attributes.rpc.service",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "attributes.rpc.system",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "attributes.rpc.connect_rpc.error_code",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "attributes.server.address",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "attributes.server.port",
+        "type": "integer",
+        "unit": ""
+      },
+      {
+        "name": "attributes.session.id",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "attributes.thread.id",
+        "type": "integer",
+        "unit": ""
+      },
+      {
+        "name": "attributes.thread.name",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "attributes.url.full",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "attributes.url.path",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "attributes.url.scheme",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "attributes.user.id",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "attributes.user_agent.original",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "meta.dropped_events_count",
+        "type": "integer",
+        "unit": ""
+      },
+      {
+        "name": "resource.aws_region",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "resource.cloud.availability_zone",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "resource.cloud.platform",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "resource.cloud.provider",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "resource.cloud.region",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "resource.cloud.account.id",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "resource.container.id",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "resource.host.arch",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "resource.host.id",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "resource.host.name",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "resource.host.type",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "resource.k8s.deployment.name",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "resource.k8s.namespace.name",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "resource.k8s.node.name",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "resource.k8s.pod.name",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "resource.k8s.pod.uid",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "resource.os.build_id",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "resource.os.description",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "resource.os.name",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "resource.os.type",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "resource.os.version",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "resource.process.command",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "resource.process.command_line",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "resource.process.owner",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "resource.process.pid",
+        "type": "integer",
+        "unit": ""
+      },
+      {
+        "name": "resource.process.executable.name",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "resource.process.executable.path",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "resource.process.runtime.description",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "resource.process.runtime.name",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "resource.process.runtime.version",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "schema.url",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "schema.version",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "scope.name",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "scope.version",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "service.name",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "service.namespace",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "service.version",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "service.instance.id",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "status.code",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "status.message",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "telemetry.auto.version",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "telemetry.distro.name",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "telemetry.distro.version",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "telemetry.sdk.language",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "telemetry.sdk.name",
+        "type": "string",
+        "unit": ""
+      },
+      {
+        "name": "telemetry.sdk.version",
+        "type": "string",
+        "unit": ""
+      }
+    ]
+  }
+]

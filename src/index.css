@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --color-zinc-650: #6e6e6e;
+  --color-zinc-850: #222222;
+  --text-sm: 0.8125rem;
+  --text-sm--line-height: 1.2307692308;
+}
+
+@utility no-scrollbar {
+  @apply [scrollbar-width:none] [&::-webkit-scrollbar]:hidden;
+}
+
+@utility focus-visible-ring {
+  @apply focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white isolate;
+}
+
+@utility focus-within-ring {
+  @apply focus-within:outline-2 focus-within:outline-offset-2 focus-within:outline-white;
+}
